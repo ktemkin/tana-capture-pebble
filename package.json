@@ -1,0 +1,41 @@
+{
+    "author": "kate@ktemk.in",
+    "dependencies": {
+        "@rebble/clay": "^1.0.8"
+    },
+    "keywords": [],
+    "name": "tana-capture-pebble",
+    "pebble": {
+        "capabilities": [
+            "location",
+            "configurable"
+        ],
+        "displayName": "tana-capture-pebble",
+        "enableMultiJS": true,
+        "messageKeys": [
+            "haveApiKey",
+            "captureText",
+            "captureTask",
+            "captureIdea",
+            "ready",
+            "successResult",
+            "errorResult"
+        ],
+        "projectType": "native",
+        "resources": {
+            "media": []
+        },
+        "sdkVersion": "3",
+        "targetPlatforms": [
+            "basalt",
+            "diorite",
+            "emery",
+            "flint"
+        ],
+        "uuid": "3682cb5a-2aa5-4f8b-b629-62a294205dcf",
+        "watchapp": {
+            "watchface": false
+        }
+    },
+    "version": "1.0.0"
+}
